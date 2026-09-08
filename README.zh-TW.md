@@ -4,7 +4,7 @@
 
 [English](./README.md) | 繁體中文
 
-[![Skills](https://img.shields.io/badge/Agent%20Skills-4%20published-orange.svg)](https://developers.openai.com/codex/skills)
+[![Skills](https://img.shields.io/badge/Agent%20Skills-3%20published-orange.svg)](https://developers.openai.com/codex/skills)
 [![MCP](https://img.shields.io/badge/MCP-1%20server-blue.svg)](https://modelcontextprotocol.io/)
 [![Desktop](https://img.shields.io/badge/Desktop-1%20app-lightgrey.svg)](https://github.com/AugustusW/chronos-ui)
 
@@ -20,14 +20,12 @@
 - **[parcel-kau-a](https://github.com/AugustusW/parcel-kau-a)** — 查台灣包裹。六家貨運直接讀它們的
   公開頁面，因為台灣沒有免費的查詢 API。
 - **[audio-leveler](https://github.com/AugustusW/audio-leveler)** — 音量忽大忽小的語音，修成穩定的。
-  它會先量響度，讓修法對得上真正的毛病，而不是照抄一段設定。
-- **[sepia](https://github.com/AugustusW/sepia)** — 去除 AI 腔的寫作 skill：小說修敘事結構，專業文件
-  依場合套規則。基於 StoryScope（arXiv:2604.03136）。
+  它會先分段量響度，針對需要的片段調整，而不是整體聲音異動。
 
 ## MCP server
 
 - **[sharedoc-mcp](https://github.com/AugustusW/sharedoc-mcp)** — 把 agent 產生的 Markdown 變成
-  可以直接給人的連結。現在走 GitHub gist，之後可以是你自己的伺服器。
+  可以直接給人的連結。現在走 GitHub gist，之後可以是你自己的伺服器。若要更完整功能可以透過Tailscale或購買網域增加密碼設定功能。
 
 ## 桌面應用
 
