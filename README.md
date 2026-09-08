@@ -4,7 +4,7 @@
 
 English | [繁體中文](./README.zh-TW.md)
 
-[![Skills](https://img.shields.io/badge/Agent%20Skills-4%20published-orange.svg)](https://developers.openai.com/codex/skills)
+[![Skills](https://img.shields.io/badge/Agent%20Skills-3%20published-orange.svg)](https://developers.openai.com/codex/skills)
 [![MCP](https://img.shields.io/badge/MCP-1%20server-blue.svg)](https://modelcontextprotocol.io/)
 [![Desktop](https://img.shields.io/badge/Desktop-1%20app-lightgrey.svg)](https://github.com/AugustusW/chronos-ui)
 
