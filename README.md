@@ -24,9 +24,6 @@ Open [SKILL.md standard](https://developers.openai.com/codex/skills) — they wo
 - **[audio-leveler](https://github.com/AugustusW/audio-leveler)** — speech audio whose volume
   keeps moving, levelled. It measures the loudness first, so the fix matches the actual fault
   instead of a copy-pasted recipe.
-- **[sepia](https://github.com/AugustusW/sepia)** — a de-AI writing skill: narrative-architecture
-  repair for fiction, venue-matched rules for professional prose. Based on StoryScope
-  (arXiv:2604.03136).
 
 ## MCP server
 
