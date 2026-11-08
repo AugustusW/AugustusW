@@ -32,6 +32,15 @@
 - **[ChronosUI](https://github.com/AugustusW/chronos-ui)** — 給你已經在用的排程器一個觀測介面，
   crontab 與 Windows 工作排程器。它不取代它們，只是讓你看得到執行紀錄、輸出與耗時。
 
+## 遊戲插件
+
+魔獸世界：永恆（Interface 16001）用，已上 CurseForge。
+
+- **[BigFontTuner](https://github.com/AugustusW/BigFontTuner)** — 調整任務文字的字級、字型與描邊，
+  附即時預覽。你不動它就什麼都不改，一鍵就能回到遊戲原本的字型。
+- **[SkillsItemsGuide](https://github.com/AugustusW/SkillsItemsGuide)** — 滑鼠移到材料就知道哪些
+  專業用得到；配方可以拆到原料，連冷卻次數一起算；職業技能依等級列出學費。資料跟著插件走，離線可用。
+
 ## 共同點
 
 - **你的機器，你的資料。** 本機轉錄、本機音訊處理、直接讀公開頁面。有牽涉服務的，自架是原本就
@@ -40,3 +49,9 @@
 - **用開放標準，不做綁定。** skill 走開放的 SKILL.md、server 走 MCP、ChronosUI 走你本來就有的排程器。
 - **文件會寫清楚它「不做」什麼。** 每份 README 都把宣稱限定在範圍內、把但書寫在正文裡，並且同時
   有英文與繁體中文。
+
+## 支持
+
+如果其中哪個工具幫你省了時間，在它的 repo 按個星，能讓下一個需要的人比較容易找到。
+想請我喝杯咖啡：[link.augustusw.com/coffee](https://link.augustusw.com/coffee)
+（目前是台灣的付款方式，國際付款之後補上）。

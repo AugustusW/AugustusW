@@ -36,6 +36,16 @@ Open [SKILL.md standard](https://developers.openai.com/codex/skills) — they wo
   already run, crontab and Windows Task Scheduler. It doesn't replace them; it shows you run
   history, captured output, and durations.
 
+## Game addons
+
+For World of Warcraft: Forever (Interface 16001), on CurseForge.
+
+- **[BigFontTuner](https://github.com/AugustusW/BigFontTuner)** — quest text size, typeface and
+  outline with a live preview. Changes nothing until you do, and one click restores the game's fonts.
+- **[SkillsItemsGuide](https://github.com/AugustusW/SkillsItemsGuide)** — hover a material to see
+  which professions use it, break a recipe down to raw materials and cooldowns, and look up class
+  skills by level with training costs. The data ships with the addon, so it works offline.
+
 ## The common thread
 
 - **Your machine, your data.** Local transcription, local audio processing, public pages read
@@ -45,3 +55,9 @@ Open [SKILL.md standard](https://developers.openai.com/codex/skills) — they wo
   existing scheduler for ChronosUI.
 - **Docs that say what a tool doesn't do.** Every README scopes its claim, states the caveats
   inline, and ships in English and 繁體中文.
+
+## Support
+
+If one of these saved you some time, a star on its repo helps the next person find it.
+To buy me a coffee: [link.augustusw.com/coffee](https://link.augustusw.com/coffee)
+(Taiwanese payment methods for now; international options are coming).
