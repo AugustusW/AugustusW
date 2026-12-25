@@ -30,6 +30,12 @@ Open [SKILL.md standard](https://developers.openai.com/codex/skills) — they wo
 - **[sharedoc-mcp](https://github.com/AugustusW/sharedoc-mcp)** — turns agent-generated Markdown
   into a link you can hand to someone. GitHub gists today, your own server tomorrow.
 
+## Self-hosting
+
+- **[codekb-local-bridge](https://github.com/AugustusW/codekb-local-bridge)** — runs an unmodified
+  [CodeKB](https://github.com/awslabs/codekb) without an AWS account. Model calls go to the Claude
+  API, which needs your own key; embeddings, vectors and files stay on services you run.
+
 ## Desktop
 
 - **[ChronosUI](https://github.com/AugustusW/chronos-ui)** — observability for the schedulers you
@@ -45,6 +51,8 @@ For World of Warcraft: Forever (Interface 16001), on CurseForge.
 - **[SkillsItemsGuide](https://github.com/AugustusW/SkillsItemsGuide)** — hover a material to see
   which professions use it, break a recipe down to raw materials and cooldowns, and look up class
   skills by level with training costs. The data ships with the addon, so it works offline.
+- **[QuestMapGuide](https://github.com/AugustusW/QuestMapGuide)** — a panel beside the world map
+  that lists the quests on that map, where each one starts, and which you have already done.
 
 ## The common thread
 
@@ -54,7 +62,7 @@ For World of Warcraft: Forever (Interface 16001), on CurseForge.
 - **Open standards over lock-in.** Open SKILL.md for the skills, MCP for the server, your
   existing scheduler for ChronosUI.
 - **Docs that say what a tool doesn't do.** Every README scopes its claim, states the caveats
-  inline, and ships in English and 繁體中文.
+  inline, and most ship in English and 繁體中文.
 
 ## Support
 

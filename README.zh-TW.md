@@ -27,6 +27,12 @@
 - **[sharedoc-mcp](https://github.com/AugustusW/sharedoc-mcp)** — 把 agent 產生的 Markdown 變成
   可以直接給人的連結。現在走 GitHub gist，之後可以是你自己的伺服器。若要更完整功能可以透過Tailscale或購買網域增加密碼設定功能。
 
+## 自架
+
+- **[codekb-local-bridge](https://github.com/AugustusW/codekb-local-bridge)** — 不用 AWS 帳號，就能執行
+  未經修改的 [CodeKB](https://github.com/awslabs/codekb)。模型走 Claude API，需要你自己的 key；
+  向量計算、向量資料與檔案都留在你自己跑的服務上。
+
 ## 桌面應用
 
 - **[ChronosUI](https://github.com/AugustusW/chronos-ui)** — 給你已經在用的排程器一個觀測介面，
@@ -40,6 +46,8 @@
   附即時預覽。你不動它就什麼都不改，一鍵就能回到遊戲原本的字型。
 - **[SkillsItemsGuide](https://github.com/AugustusW/SkillsItemsGuide)** — 滑鼠移到材料就知道哪些
   專業用得到；配方可以拆到原料，連冷卻次數一起算；職業技能依等級列出學費。資料跟著插件走，離線可用。
+- **[QuestMapGuide](https://github.com/AugustusW/QuestMapGuide)** — 世界地圖旁的面板，列出這張地圖上的
+  任務、每個任務從哪裡接，以及哪些已經做完。
 
 ## 共同點
 
@@ -47,7 +55,7 @@
   支援的路，不是事後補的。
 - **不擋在註冊牆後面。** 不需要 API key 或帳號的工具，就真的不需要。
 - **用開放標準，不做綁定。** skill 走開放的 SKILL.md、server 走 MCP、ChronosUI 走你本來就有的排程器。
-- **文件會寫清楚它「不做」什麼。** 每份 README 都把宣稱限定在範圍內、把但書寫在正文裡，並且同時
+- **文件會寫清楚它「不做」什麼。** 每份 README 都把宣稱限定在範圍內、把但書寫在正文裡，多數同時
   有英文與繁體中文。
 
 ## 支持
